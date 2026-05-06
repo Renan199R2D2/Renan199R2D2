@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Renan
 
-<!--
-**Renan199R2D2/Renan199R2D2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor Mobile focado em Flutter  
+🔥 Experiência com Firebase e APIs REST  
+🚀 Construindo aplicações modernas e funcionais  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+
+- Flutter / Dart
+- Firebase (Auth, Firestore)
+- REST APIs
+- Git & GitHub
+
+---
+
+## 📱 Projetos em destaque
+
+🚧 Em construção...
+
+---
+
+## 📊 Estatísticas
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Renan199R2D2&show_icons=true&theme=dark)
+
+---
+
+## 📫 Contato
+
+- LinkedIn: https://www.linkedin.com/in/renan-vinicius-gomes-de-oliveira-686305132/

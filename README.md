@@ -9,9 +9,14 @@
 ## 🛠️ Tecnologias
 
 - Flutter / Dart
+- Kotlin
+- JavaScript
+- Node.js
+- React
 - Firebase (Auth, Firestore)
 - REST APIs
 - Git & GitHub
+- Clean Code
 
 ---
 
